@@ -14,7 +14,7 @@ object Dependencies:
     val decline = "2.6.2"
     val elastic4s = "9.5.1"
     val fs2 = "3.16.0"
-    val fs2Data = "1.14.1"
+    val fs2Data = "1.15.0"
     val http4s = "0.23.39"
     val mongo4cats = "0.8.0"
     val otel4sCore = "1.2.0"
