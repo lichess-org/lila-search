@@ -20,23 +20,23 @@ jobs:
   stage:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - uses: actions/setup-java@v6.1.0
         with:
           distribution: temurin
           java-version: 25
       - name: Setup sbt
-        uses: sbt/setup-sbt@v1
+        uses: sbt/setup-sbt@v1.5.16
       - run: sbt stage
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@v7.0.2
         with:
           name: lila-search-app
           path: modules/app/target/universal/stage
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@v7.0.2
         with:
           name: lila-search-ingestor
           path: modules/ingestor-app/target/universal/stage
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@v7.0.2
         with:
           name: lila-search-cli
           path: modules/ingestor-cli/target/universal/stage
@@ -67,7 +67,7 @@ jobs:
       group: deploy-${{ inputs.env }}
     steps:
       - name: Download artifact
-        uses: actions/download-artifact@v8
+        uses: actions/download-artifact@v8.0.2
         with:
           name: ${{ matrix.artifact }}
           path: stage
