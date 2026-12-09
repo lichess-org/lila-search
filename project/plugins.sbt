@@ -5,7 +5,7 @@ excludeDependencies ++= Seq(
 
 addSbtPlugin("ch.epfl.scala" % "sbt-scalafix" % "0.14.10")
 
-addSbtPlugin("com.disneystreaming.smithy4s" % "smithy4s-sbt-codegen" % "0.19.13")
+addSbtPlugin("com.disneystreaming.smithy4s" % "smithy4s-sbt-codegen" % "0.19.14")
 
 addSbtPlugin("com.eed3si9n" % "sbt-buildinfo" % "0.14.0")
 
